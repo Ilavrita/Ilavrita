@@ -30,7 +30,7 @@
     "api:verify": "./scripts/verify-openapi.sh"
   },
   "devDependencies": {
-    "@redocly/cli": "2.82.0",
+    "@redocly/cli": "2.84.0",
     "turbo": "2.11.13",
     "typescript": "7.0.2"
   }
