@@ -21,7 +21,7 @@ require (
 	// path encodes every domain, so an ASCII lookalike cannot skip the validation a
 	// Unicode domain gets.
 	golang.org/x/net v0.63.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
