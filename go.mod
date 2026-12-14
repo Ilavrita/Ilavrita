@@ -3,7 +3,7 @@ module github.com/Ilavrita/Ilavrita
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/pocketbase/dbx v1.12.0
 	// Ilavrita builds exclusively against the Ilavrita PocketBase fork, vendored as
 	// a pinned git submodule at third_party/pocketbase.
@@ -16,12 +16,12 @@ require (
 	// Run `make bootstrap` (or `git submodule update --init --recursive`) before building.
 	github.com/pocketbase/pocketbase v0.0.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.61.0
 	// IDNA (UTS #46) is how packages/project normalises an email domain. One code
 	// path encodes every domain, so an ASCII lookalike cannot skip the validation a
 	// Unicode domain gets.
-	golang.org/x/net v0.63.0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/net v0.64.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
@@ -46,8 +46,8 @@ require (
 	golang.org/x/image v0.46.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
